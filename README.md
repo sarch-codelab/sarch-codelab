@@ -33,10 +33,10 @@ Una ventana a mis repositorios públicos con actividad de código reciente; no e
 
 <!-- RECENT-REPOS:START -->
 <ul>
-<li><a href="https://github.com/sarch-codelab/ghost-browser"><strong>ghost-browser</strong></a> <br><sub>Rust · Último push: 2026-11-28</sub></li>
-<li><a href="https://github.com/sarch-codelab/portalpilot-app"><strong>portalpilot-app</strong></a> <br><sub>Dart · Último push: 2026-11-27</sub></li>
-<li><a href="https://github.com/sarch-codelab/portalpilot"><strong>portalpilot</strong></a> <br><sub>HTML · Último push: 2026-11-27</sub></li>
-<li><a href="https://github.com/sarch-codelab/spark-os"><strong>spark-os</strong></a> <br><sub>PowerShell · Último push: 2026-11-26</sub></li>
+<li><a href="https://github.com/sarch-codelab/Interplus"><strong>Interplus</strong></a> <br><sub>Sin lenguaje principal · Último push: 2026-11-30</sub></li>
+<li><a href="https://github.com/sarch-codelab/Atelier-Studio"><strong>Atelier-Studio</strong></a> <br><sub>JavaScript · Último push: 2026-11-30</sub></li>
+<li><a href="https://github.com/sarch-codelab/Atelier-Field"><strong>Atelier-Field</strong></a> <br><sub>JavaScript · Último push: 2026-11-30</sub></li>
+<li><a href="https://github.com/sarch-codelab/RYVAK"><strong>RYVAK</strong></a> <br><sub>TypeScript · Último push: 2026-11-30</sub></li>
 </ul>
 <!-- RECENT-REPOS:END -->
 
